@@ -3,6 +3,7 @@
 ## 2026-11-04
 
 - Added [Auto-Ontology](/auto-ontology.md).
+- Added [Floci](/floci.md).
 
 ## 2026-10-24
 
