@@ -6,6 +6,7 @@
 - Added [Floci](/floci.md).
 - Added [JBang](/jbang.md).
 - Added [PIT (Pitest)](/pitest.md).
+- Added [Elephant-Goldfish Model (EGM)](/elephant-goldfish-model.md).
 
 ## 2026-10-24
 
