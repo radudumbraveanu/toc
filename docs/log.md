@@ -4,6 +4,7 @@
 
 - Added [Auto-Ontology](/auto-ontology.md).
 - Added [Floci](/floci.md).
+- Added [JBang](/jbang.md).
 
 ## 2026-10-24
 
