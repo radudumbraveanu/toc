@@ -1,5 +1,9 @@
 # Log
 
+## 2026-11-04
+
+- Added [Auto-Ontology](/auto-ontology.md).
+
 ## 2026-10-24
 
 - Added [Apache Calcite](/calcite.md).
