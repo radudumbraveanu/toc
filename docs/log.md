@@ -1,5 +1,9 @@
 # Log
 
+## 2026-11-19
+
+- Added [Pessimists Archive](/pessimists-archive.md).
+
 ## 2026-11-04
 
 - Added [Auto-Ontology](/auto-ontology.md).
