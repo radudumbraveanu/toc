@@ -1,7 +1,7 @@
 ---
 type: Technology
 title: Floci
-description: A free, MIT-licensed local AWS emulator: one container (or native binary) that answers AWS API calls on port 4566, with no AWS account or auth token.
+description: "A free, MIT-licensed local AWS emulator: one container (or native binary) that answers AWS API calls on port 4566, with no AWS account or auth token."
 resource: https://github.com/floci-io/floci
 tags: [aws, local-development, testing, localstack-alternative, ci, docker]
 generated: { by: claude/sonnet-5.5, at: 2026-11-04T10:00:00Z }

@@ -1,7 +1,7 @@
 ---
 type: Technology
 title: PIT (Pitest)
-description: A mutation testing tool for Java: it plants small bugs in your compiled code and checks whether your tests notice.
+description: "A mutation testing tool for Java: it plants small bugs in your compiled code and checks whether your tests notice."
 resource: https://pitest.org/
 tags: [java, testing, mutation-testing, test-quality, weak-assertions, ci]
 generated: { by: claude/sonnet-5.5, at: 2026-11-04T12:00:00Z }
