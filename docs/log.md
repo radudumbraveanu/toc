@@ -1,5 +1,9 @@
 # Log
 
+## 2026-11-29
+
+- Added [Rage4J](/rage4j.md).
+
 ## 2026-11-26
 
 - Added [Scientist4J](/scientist4j.md).
