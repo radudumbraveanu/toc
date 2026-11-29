@@ -2,6 +2,7 @@
 
 ## 2026-11-29
 
+- Added [Apache Ossie](/apache-ossie.md).
 - Added [Rage4J](/rage4j.md).
 
 ## 2026-11-26
